@@ -2,6 +2,7 @@
 
 ## **Progres razvoja igre:**
 [Izvestaj 01](https://github.com/MATF-RS19/RS008-feeding-frenzy/wiki/Izvestaj-01)
+
 [Izvestaj 02](https://github.com/MATF-RS19/RS008-feeding-frenzy/wiki/Izvestaj-02)
 
 
