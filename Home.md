@@ -5,7 +5,7 @@
 
 [Izvestaj 02](https://github.com/MATF-RS19/RS008-feeding-frenzy/wiki/Izvestaj-02)
 
-[Izvestaj 02](https://github.com/MATF-RS19/RS008-feeding-frenzy/wiki/Izvestaj-03)
+[Izvestaj 03](https://github.com/MATF-RS19/RS008-feeding-frenzy/wiki/Izvestaj-03)
 
 
 
