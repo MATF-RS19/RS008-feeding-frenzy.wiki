@@ -1,5 +1,5 @@
 **#Zavrseno:**
-- Postavljena grupa arhitektura koda
+- Postavljena gruba arhitektura koda
 - Implementiran input menadzer koji racuna poziciju kursora na ekranu
 - Implementirana glavna petlja igre
 
