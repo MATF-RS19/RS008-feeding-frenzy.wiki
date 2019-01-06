@@ -7,3 +7,5 @@
 - Srediti UI tako da bude lepo grupisan
 
 ![Screen2](https://i.imgur.com/QQMt5VS.png)
+
+![Screen3](https://i.imgur.com/P8bRxBQ.png)
